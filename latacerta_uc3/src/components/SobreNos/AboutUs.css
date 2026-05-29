@@ -1,0 +1,44 @@
+.about-us {
+  background-color: #f5f5f5;
+  padding: 4rem 2rem;
+}
+
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.planet-image {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+}
+
+.about-us h2 {
+  font-size: 2rem;
+  color: #1d1d1d;
+  margin-bottom: 1.5rem;
+}
+
+.about-us p {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .about-us {
+    padding: 2rem 1rem;
+  }
+
+  .about-us h2 {
+    font-size: 1.5rem;
+  }
+
+  .about-us p {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,61 @@
+.transform {
+  background: linear-gradient(135deg, #1d7354 0%, #2d9d72 100%);
+  padding: 4rem 2rem;
+  color: white;
+}
+
+.transform-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.transform h2 {
+  font-size: 2rem;
+  margin: 0 0 1rem 0;
+}
+
+.transform > div > p {
+  font-size: 1.1rem;
+  margin: 0 0 3rem 0;
+  opacity: 0.95;
+  line-height: 1.6;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.stat-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.stat-number {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.stat-label {
+  color: #e8e8e8;
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .transform {
+    padding: 2rem 1rem;
+  }
+
+  .transform h2 {
+    font-size: 1.5rem;
+  }
+
+  .stats-grid {
+    gap: 1.5rem;
+  }
+}

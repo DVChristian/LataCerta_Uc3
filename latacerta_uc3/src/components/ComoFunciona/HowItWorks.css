@@ -1,0 +1,128 @@
+.how-it-works {
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.how-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.how-it-works h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #1d1d1d;
+  margin-bottom: 3rem;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.step {
+  text-align: center;
+  position: relative;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background-color: #2d9d72;
+  color: white;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.step h3 {
+  color: #1d1d1d;
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.step p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.app-mockup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.phone-mockup {
+  max-width: 300px;
+  max-height: 500px;
+  object-fit: contain;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+  background-image:
+    radial-gradient(
+      circle at 30% 30%,
+      rgba(45, 157, 114, 0.1) 5%,
+      transparent 5%
+    ),
+    radial-gradient(
+      circle at 70% 60%,
+      rgba(45, 157, 114, 0.1) 5%,
+      transparent 5%
+    ),
+    radial-gradient(
+      circle at 50% 80%,
+      rgba(45, 157, 114, 0.1) 5%,
+      transparent 5%
+    );
+}
+
+.map-dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background-color: #1d7354;
+  border-radius: 50%;
+  border: 3px solid rgba(45, 157, 114, 0.3);
+}
+
+.dot-1 {
+  top: 30%;
+  left: 30%;
+}
+
+.dot-2 {
+  top: 60%;
+  right: 20%;
+}
+
+.dot-3 {
+  bottom: 25%;
+  left: 50%;
+}
+
+@media (max-width: 768px) {
+  .how-it-works {
+    padding: 2rem 1rem;
+  }
+
+  .how-it-works h2 {
+    font-size: 1.5rem;
+  }
+
+  .steps-grid {
+    gap: 2rem;
+  }
+
+  .phone {
+    width: 180px;
+    height: 360px;
+  }
+}

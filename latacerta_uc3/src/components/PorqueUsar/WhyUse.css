@@ -1,0 +1,77 @@
+.why-use {
+  background-color: white;
+  padding: 4rem 2rem;
+}
+
+.why-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-use h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #1d1d1d;
+  margin-bottom: 3rem;
+}
+
+.brand {
+  color: #1d7354;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.reason-card {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s;
+  border-left: 4px solid transparent;
+}
+
+.reason-card:hover {
+  border-left-color: #1d7354;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.reason-icon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+  display: inline-block;
+  object-fit: contain;
+}
+
+.reason-card h3 {
+  color: #1d1d1d;
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.reason-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .why-use {
+    padding: 2rem 1rem;
+  }
+
+  .why-use h2 {
+    font-size: 1.5rem;
+  }
+
+  .reasons-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
